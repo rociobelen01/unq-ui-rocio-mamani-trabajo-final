@@ -1,4 +1,5 @@
-import "./GameHeader.css"
+import "./GameHeader.css";
+import { Timer } from "../Timer/Timer";
 
 export function GameHeader({ timeLeft, score, wordsCount, nextLetter, status }) {
     return (
@@ -6,17 +7,17 @@ export function GameHeader({ timeLeft, score, wordsCount, nextLetter, status }) 
             <h1>Palabras Encadenadas</h1>
 
             <div className="hud">
-                <span>Tiempo: {timeLeft}s</span>
+                <Timer status={status} timeLeft={timeLeft} />
                 <span>Puntaje: {score}</span>
                 <span>Palabras: {wordsCount}</span>
             </div>
 
             <div className="hint-bar">
                 {status === "idle" && (
-                    <p> Ingresá la primera palabra. </p>
+                    <p>Ingresá la primera palabra.</p>
                 )}
                 {status === "playing" && nextLetter && (
-                    <p> Debe empezar con la letra: <strong>{nextLetter}</strong> </p>
+                    <p>Debe empezar con la letra: <strong>{nextLetter}</strong></p>
                 )}
                 {status === "finished" && <p>¡Tiempo agotado!</p>}
             </div>

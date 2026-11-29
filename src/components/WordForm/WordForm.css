@@ -19,7 +19,7 @@
     width: 100%;
     background: transparent;
     border: none;
-    border-bottom: 2px solid currentColor;
+    border-bottom: 2px solid var(--timer-color);
     color: inherit;
     font-size: 2.2rem;
     font-weight: 500;
@@ -27,6 +27,7 @@
     text-transform: uppercase;
     padding: 0.45rem 0.25rem;
     outline: none;
+    transition: border-color 0.3s ease;
 }
 
 .word-form input::placeholder {
@@ -37,15 +38,15 @@
 }
 
 .word-form button {
-    background-color: #c1121f;
-    color: #ffffff;
+    background-color: var(--timer-color);
+    color: #0b0f0e;
     border: none;
-    border-radius: 5px;
-    padding: 0.75rem 1.6rem;
+    border-radius: 6px;
+    padding: 0.75rem 1.75rem;
     font-size: 0.95rem;
-    font-weight: 600;
+    font-weight: 700;
     cursor: pointer;
-    transition: opacity 0.2s ease, transform 0.15s ease;
+    transition: background-color 0.3s ease, transform 0.15s ease, opacity 0.2s ease;
 }
 
 .word-form button:hover:not(:disabled) {
@@ -62,11 +63,7 @@
     margin: 0;
     padding: 0.35rem 0.8rem;
     border-radius: 4px;
-    background-color: rgba(0, 0, 0, 0.22);
+    background-color: rgba(255, 255, 255, 0.1);
     font-size: 0.95rem;
     font-weight: 500;
-}
-
-.tone--finished .error-message {
-    background-color: rgba(255, 255, 255, 0.12);
 }

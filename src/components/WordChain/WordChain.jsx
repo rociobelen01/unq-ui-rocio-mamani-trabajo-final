@@ -1,3 +1,5 @@
+import "./WordChain.css"
+
 export function WordChain({ chain }) {
     return (
         <section className="chain-section">
