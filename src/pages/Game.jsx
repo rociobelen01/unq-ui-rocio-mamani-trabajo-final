@@ -6,13 +6,7 @@ import {
 } from "../components";
 import "./Game.css";
 import { useGame } from "../hooks/useGame";
-
-function getToneClass(status, timeLeft) {
-    if (status === "finished") return "tone--finished";
-    if (timeLeft <= 4) return "tone--danger";
-    if (timeLeft <= 8) return "tone--warn";
-    return "tone--ok";
-}
+import { getTimerColor } from "../utils/timerColors";
 
 export function Game() {
     const {
@@ -27,34 +21,42 @@ export function Game() {
         submitWord,
         restartGame,
     } = useGame();
-    const toneClass = getToneClass(status, timeLeft);
+
+    const timerColor = status === "finished" ? "#EF4444" : getTimerColor(timeLeft);
 
     return (
-        <section className={`game-page ${toneClass}`}>
-            <GameHeader
-                timeLeft={timeLeft}
-                score={score}
-                wordsCount={wordsCount}
-                nextLetter={nextLetter}
-                status={status}
-            />
-            {status === "finished" ? (
-                <GameOverPanel
-                    score={score}
-                    wordsCount={wordsCount}
-                    onRestart={restartGame}
-                />
-            ) : (
-                <WordForm
-                    nextLetter={nextLetter}
-                    error={error}
-                    isValidating={isValidating}
-                    disabled={status === "finished"}
-                    resetTrigger={chain.length}
-                    onSubmitWord={submitWord}
-                />
-            )}
+        <section
+            className={`game-page ${status === "finished" ? "is-finished" : ""}`}
+            style={{ "--timer-color": timerColor }}
+        >
+            <div className="game-layout">
+                <div className="game-board">
+                    <GameHeader
+                        timeLeft={timeLeft}
+                        score={score}
+                        wordsCount={wordsCount}
+                        nextLetter={nextLetter}
+                        status={status}
+                    />
 
+                    {status === "finished" ? (
+                        <GameOverPanel
+                            score={score}
+                            wordsCount={wordsCount}
+                            onRestart={restartGame}
+                        />
+                    ) : (
+                        <WordForm
+                            nextLetter={nextLetter}
+                            error={error}
+                            isValidating={isValidating}
+                            disabled={status === "finished"}
+                            resetTrigger={chain.length}
+                            onSubmitWord={submitWord}
+                        />
+                    )}
+                </div>
+            </div>
             <WordChain chain={chain} />
         </section>
     );
