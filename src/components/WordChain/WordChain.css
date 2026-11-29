@@ -1,0 +1,50 @@
+.chain-section {
+    width: 100%;
+    max-width: 780px;
+}
+
+.chain-section h2 {
+    margin: 0 0 0.6rem;
+    font-size: 0.85rem;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    opacity: 0.8;
+}
+
+.empty-chain {
+    margin: 0;
+    font-size: 0.9rem;
+    opacity: 0.75;
+}
+
+.word-chain {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.4rem;
+}
+
+.word-chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    font-size: 0.95rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    padding: 0.25rem 0.6rem;
+    border-radius: 999px;
+    background-color: rgba(255, 255, 255, 0.14);
+}
+
+.tone--finished .word-chip {
+    background-color: rgba(255, 255, 255, 0.12);
+    color: #f4f4f6;
+}
+
+.arrow {
+    opacity: 0.7;
+}
