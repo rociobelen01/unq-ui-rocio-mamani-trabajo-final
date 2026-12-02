@@ -19,6 +19,20 @@
     color: #0b0f0e;
 }
 
+.ui-btn--secondary {
+    background-color: rgba(255, 255, 255, 0.08);
+    border-color: rgba(255, 255, 255, 0.16);
+    color: #f3f6f5;
+}
+
+.ui-btn:disabled {
+    background-color: rgba(255, 255, 255, 0.08);
+    border-color: rgba(255, 255, 255, 0.14);
+    color: rgba(243, 246, 245, 0.45);
+    box-shadow: none;
+    cursor: not-allowed;
+}
+
 .ui-btn--danger {
     color: #ffffff;
 }
