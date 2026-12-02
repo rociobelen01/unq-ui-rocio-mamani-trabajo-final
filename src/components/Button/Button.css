@@ -1,0 +1,33 @@
+.ui-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.55rem;
+    min-width: 140px;
+    min-height: 44px;
+    padding: 0.7rem 1.5rem;
+    border-radius: 8px;
+    font-size: 0.95rem;
+    font-weight: 700;
+    cursor: pointer;
+    border: 1px solid var(--btn-color);
+    background-color: var(--btn-color);
+    transition: transform 0.15s ease, box-shadow 0.25s ease, opacity 0.2s ease;
+}
+
+.ui-btn--primary {
+    color: #0b0f0e;
+}
+
+.ui-btn--danger {
+    color: #ffffff;
+}
+
+.ui-btn--glow {
+    box-shadow: 0 0 18px color-mix(in srgb, var(--btn-color) 55%, transparent);
+}
+
+.ui-btn--glow:hover:not(:disabled) {
+    transform: translateY(-1px);
+    box-shadow: 0 0 26px color-mix(in srgb, var(--btn-color) 75%, transparent);
+}

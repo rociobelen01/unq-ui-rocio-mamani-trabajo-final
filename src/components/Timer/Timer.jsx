@@ -44,9 +44,6 @@ export function Timer({ timeLeft, status }) {
 
             <div className="timer-ring__center">
                 <span className="timer-ring__value">{formattedTime}</span>
-                <span className="timer-ring__label">
-                    {status === "finished" ? "FIN" : `${safeTime}s`}
-                </span>
             </div>
         </div>
     );

@@ -13,10 +13,6 @@
     transition: background-color 0.35s ease, color 0.3s ease;
 }
 
-.game-page.is-finished {
-    background-color: #0d0f11;
-}
-
 .game-layout {
     width: 100%;
     max-width: 960px;
