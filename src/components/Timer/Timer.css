@@ -37,7 +37,6 @@
         stroke 0.3s ease;
 }
 
-/* Estilo exclusivo para la capa de brillo trasera */
 .timer-ring__progress--glow {
     stroke-width: 9;
     opacity: 0.65;
@@ -63,13 +62,4 @@
     line-height: 1.1;
     color: var(--timer-color);
     transition: color 0.3s ease;
-}
-
-.timer-ring__label {
-    font-size: 0.75rem;
-    font-weight: 600;
-    letter-spacing: 0.08em;
-    white-space: nowrap;
-    line-height: 1.1;
-    opacity: 0.75;
 }
