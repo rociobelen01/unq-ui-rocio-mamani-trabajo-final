@@ -1,5 +1,7 @@
-import { GameHeader, GameOverPanel, WordChain, WordForm, TopBar } from "../components";
+import { GameHeader, GameOverPanel, WordChain, WordForm, TopBar, Leaderboard } from "../components";
+import { useState } from "react";
 import { useGame } from "../hooks/useGame";
+import { useLeaderboard } from "../hooks/useLeaderboard";
 import { GAME_PALETTE, getTimerColor } from "../utils/timerColors";
 import "./Game.css";
 
@@ -16,13 +18,13 @@ export function Game() {
         submitWord,
         restartGame,
     } = useGame();
-
-    const timerColor =
-        status === "finished" ? GAME_PALETTE.danger : getTimerColor(timeLeft);
+    const { entries, lastScoreId } = useLeaderboard(status, score, wordsCount);
+    const [isLeaderboardOpen, setIsLeaderboardOpen] = useState(false);
+    const timerColor = status === "finished" ? GAME_PALETTE.danger : getTimerColor(timeLeft);
 
     return (
         <section className="game-page" style={{ "--timer-color": timerColor }}>
-            <TopBar status={status} onNewGame={restartGame} />
+            <TopBar status={status} onNewGame={restartGame} onOpenLeaderboard={() => setIsLeaderboardOpen(true)} />
             <main className="game-content">
                 <div className="game-layout">
                     <div className="game-board">
@@ -43,6 +45,7 @@ export function Game() {
                 </div>
                 <WordChain chain={chain} />
             </main>
+            <Leaderboard isOpen={isLeaderboardOpen} onClose={() => setIsLeaderboardOpen(false)} entries={entries} lastScoreId={lastScoreId} />
         </section>
     );
 }
