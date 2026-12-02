@@ -1,4 +1,4 @@
-const WORD_API_BASE_URL = "https://word-api-hmlg.vercel.app";
+const WORD_API_BASE_URL = "https://word-api-pied.vercel.app";
 
 export const validateWord = async (word) => {
     const queryParams = new URLSearchParams({ word });

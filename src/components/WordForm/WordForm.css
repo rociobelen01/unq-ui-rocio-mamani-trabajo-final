@@ -37,28 +37,6 @@
     letter-spacing: 0.06em;
 }
 
-.word-form button {
-    background-color: var(--timer-color);
-    color: #0b0f0e;
-    border: none;
-    border-radius: 6px;
-    padding: 0.75rem 1.75rem;
-    font-size: 0.95rem;
-    font-weight: 700;
-    cursor: pointer;
-    transition: background-color 0.3s ease, transform 0.15s ease, opacity 0.2s ease;
-}
-
-.word-form button:hover:not(:disabled) {
-    opacity: 0.92;
-    transform: translateY(-1px);
-}
-
-.word-form button:disabled {
-    opacity: 0.55;
-    cursor: not-allowed;
-}
-
 .error-message {
     margin: 0;
     padding: 0.35rem 0.8rem;

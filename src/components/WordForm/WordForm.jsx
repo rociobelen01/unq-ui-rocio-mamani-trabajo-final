@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from "react";
+import { Button } from "../Button/Button";
 import "./WordForm.css"
 
 export function WordForm({
@@ -42,11 +43,10 @@ export function WordForm({
                     disabled={disabled || isValidating}
                     autoComplete="off"
                 />
-                <button type="submit" disabled={disabled || isValidating}>
+                <Button type="submit" color="var(--timer-color)" glow disabled={disabled || isValidating} >
                     {isValidating ? "Validando..." : "Enviar"}
-                </button>
+                </Button>
             </form>
-
             {error && (
                 <p className="error-message" role="alert">
                     {error}
