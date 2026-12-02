@@ -1,6 +1,6 @@
 # Palabras Encadenadas
 
-Trabajo Final Integrador (TFI) de la materia **Construcción de Interfaces de Usuario** — Universidad Nacional de Quilmes (UNQ).
+Trabajo Final Integrador (TFI) de la materia **Construcción de Interfaces de Usuario** — Universidad Nacional de Quilmes.
 
 ## Reglas del juego
 - La partida comienza al ingresar la primera palabra válida.
@@ -40,13 +40,13 @@ Iniciar el servidor de desarrollo:
 npm run dev
 ```
 
-Luego abrir el navegador en la dirección la URL: `http://localhost:5173`.
+Luego abrir el navegador en la URL: `http://localhost:5173`.
 
 
 ## Tecnologías utilizadas
 
 - **React**
 - **Vite**
-- **JavaScript (ES6+)**
+- **JavaScript**
 - **CSS**
 
