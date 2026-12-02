@@ -4,8 +4,6 @@ import { Timer } from "../Timer/Timer";
 export function GameHeader({ timeLeft, score, wordsCount, nextLetter, status }) {
     return (
         <header className="game-header">
-            <h1>Palabras Encadenadas</h1>
-
             {status !== "finished" && (
                 <div className="hud">
                     <Timer status={status} timeLeft={timeLeft} />
