@@ -1,16 +1,52 @@
-# React + Vite
+# Palabras Encadenadas
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Trabajo Final Integrador (TFI) de la materia **Construcción de Interfaces de Usuario** — Universidad Nacional de Quilmes (UNQ).
 
-Currently, two official plugins are available:
+## Reglas del juego
+- La partida comienza al ingresar la primera palabra válida.
+- Cada nueva palabra debe:
+  - Existir en el diccionario español (validado mediante la API de la cátedra).
+  - No haber sido utilizada previamente en la misma partida.
+  - Comenzar con la **última letra** de la palabra válida anterior.
+- El jugador dispone de **15 segundos** por turno; cada acierto reinicia el temporizador y suma **1 punto por cada letra** de la palabra ingresada.
+- Si el tiempo llega a `00:00`, la partida finaliza y se muestra el puntaje total junto con la cantidad de palabras válidas encadenadas.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
 
-## React Compiler
+## Instalación
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Clonar el repositorio:
 
-## Expanding the ESLint configuration
+```bash
+git clone https://github.com/rociobelen01/unq-ui-rocio-mamani-trabajo-final.git
+```
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Ingresar al directorio del proyecto:
+
+```bash
+cd unq-ui-rocio-mamani-trabajo-final
+```
+
+Instalar dependencias:
+
+```bash
+npm install
+```
+
+## Ejecución
+
+Iniciar el servidor de desarrollo:
+
+```bash
+npm run dev
+```
+
+Luego abrir el navegador en la dirección la URL: `http://localhost:5173`.
+
+
+## Tecnologías utilizadas
+
+- **React**
+- **Vite**
+- **JavaScript (ES6+)**
+- **CSS**
+
